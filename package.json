@@ -4,9 +4,7 @@
   "description": "",
   "main": "index.js",
 "scripts": {
-    "test": "cucumber-js -p default -c support/cucumber.mjs",
-    "test:headed": "HEADLESS=false cucumber-js -p default -c support/cucumber.mjs",
-    "report": "npx cucumber-html-reporter --theme bootstrap --jsonFile=reports/cucumber-report.json --output=reports/cucumber-report.html"
+    "test": "npx cucumber-js"
   },
 
   "keywords": [],

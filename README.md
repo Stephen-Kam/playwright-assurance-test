@@ -29,6 +29,10 @@ Instructions on how to do so are below:
 
 > node --version
 
+- Install playwright
+
+> npx playwright install
+
 ### Running the tests
 
 > npm test
