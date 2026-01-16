@@ -1,0 +1,21 @@
+{
+  "name": "playwright-assurance-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+    "test": "cucumber-js -p default -c support/cucumber.mjs",
+    "test:headed": "HEADLESS=false cucumber-js -p default -c support/cucumber.mjs",
+    "report": "npx cucumber-html-reporter --theme bootstrap --jsonFile=reports/cucumber-report.json --output=reports/cucumber-report.html"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "12.5.0",
+    "@playwright/test": "1.57.0",
+    "cucumber-html-reporter": "7.2.0"
+  }
+}
