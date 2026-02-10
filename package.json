@@ -12,8 +12,11 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@cucumber/cucumber": "12.5.0",
-    "@playwright/test": "1.57.0",
+    "@cucumber/cucumber": "12.6.0",
+    "@playwright/test": "1.58.2",
     "cucumber-html-reporter": "7.2.0"
+  },
+  "overrides": {
+    "semver": "7.7.4"
   }
 }
